@@ -7,5 +7,15 @@
   "description": "Plugin for playing videos from Kick.com",
   "siteMatch": [
     "https://kick.com/*"
+  ],
+  "redirects": [
+    {
+      "pattern": "https://kick.com/:slug/videos/:videoId([\\w\\-]+)",
+      "path": "/videos/:videoId"
+    },
+    {
+      "pattern": "https://kick.com/:slug((?!(?:browse|categories|category|following|search|dashboard|settings|privacy-policy|terms-of-service|community-guidelines|video)(?:/|$))[\\w\\-]+){/*}?",
+      "path": "/channels/:slug"
+    }
   ]
 }
